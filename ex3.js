@@ -1,5 +1,3 @@
-// try, catch, finally
-
 let continuar = 'S';
 let fatorial = 1;
 
